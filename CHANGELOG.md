@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update github.com/onsi/ginkgo/v2 to v2.35.0
+
 ## v2.3.2
 
 - chore: remove 28 stale vulnerability ignore IDs
