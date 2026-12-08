@@ -1,6 +1,6 @@
 module github.com/bborbe/git-sync
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/golang/glog v1.2.5

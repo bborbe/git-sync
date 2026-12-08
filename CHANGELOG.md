@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update Go to 1.27.5
+
 ## v2.3.3
 
 - chore: update github.com/onsi/ginkgo/v2 to v2.35.0
