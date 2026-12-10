@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update go module dependencies
+
 ## v2.3.4
 
 - chore: update Go to 1.27.5
